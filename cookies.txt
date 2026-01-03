@@ -1,0 +1,6 @@
+ydl_opts = {
+    'format': 'bestaudio/best',
+    'quiet': True,
+    'nocheckcertificate': True,
+    'cookiefile': 'cookies.txt',  # ใส่ path ของไฟล์ cookies
+}
