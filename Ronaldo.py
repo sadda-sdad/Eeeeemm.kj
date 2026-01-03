@@ -2,6 +2,7 @@ import discord
 from discord.ext import commands
 import yt_dlp
 import asyncio
+import os
 
 # ----------------- CONFIG -----------------
 intents = discord.Intents.default()
@@ -217,4 +218,4 @@ async def panel(ctx):
     panel_message[ctx.guild.id] = msg
 
 # ----------------- RUN -----------------
-bot.run("TOKEN_ของคุณ")
+bot.run(os.environ["DISCORD_TOKEN"])
